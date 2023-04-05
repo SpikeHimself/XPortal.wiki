@@ -1,3 +1,3 @@
 Welcome to the XPortal wiki!
 
-* [Enable Debug logging](https://github.com/SpikeHimself/XPortal/wiki/Enable-Debug-logging)
+* [Enable debug logging](https://github.com/SpikeHimself/resources/wiki/BepInEx:-Enable-debug-logging)
